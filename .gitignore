@@ -19,3 +19,4 @@ __pycache__/
 bench/rust/target/
 bench/js/node_modules/
 bench/js/dist/
+.vscode/
